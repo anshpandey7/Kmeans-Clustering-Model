@@ -4,11 +4,7 @@ A complete K-Means clustering notebook built on a custom customer segmentation d
 
 ## Files
 
-- `k_means_clustering.ipynb` — Full Jupyter notebook covering:
-  - **Phase 1:** Core concepts (K-Means algorithm, inertia/SSE, reading an elbow plot, and why feature scaling matters)
-  - **Phase 2:** Dataset description (`160` rows, `5` columns)
-  - **Phase 3:** Data loading & inspection, raw scatter plot, categorical encoding + `MinMaxScaler`, Elbow method (`k = 1..10`), elbow justification (`k = 4`), `fit_predict` with `random_state=42`, cluster + `km.cluster_centers_` visualization with legend, and cluster interpretations
-  - **Bonus:** `silhouette_score` comparison across `k = 2..10`
+- `k_means_clustering.ipynb` — Full Jupyter notebook 
 - `customer_segments.csv` — 160-row retail customer dataset (`CustomerID`, `Region`, `Membership_Tier`, `Annual_Income_k`, `Spending_Score`)
 - `graphs/` — Pre-generated high-resolution PNG charts from `customer_segments.csv`:
   - `1_raw_scatter_plot.png` — Raw `Annual_Income_k` vs. `Spending_Score` scatter plot (Step 2)

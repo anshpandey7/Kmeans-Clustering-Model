@@ -8,7 +8,7 @@ A complete K-Means clustering notebook built on a custom customer segmentation d
 - `customer_segments.csv` — 160-row retail customer dataset (`CustomerID`, `Region`, `Membership_Tier`, `Annual_Income_k`, `Spending_Score`)
 - `graphs/` — Pre-generated high-resolution PNG charts from `customer_segments.csv`:
   - `1_raw_scatter_plot.png` — Raw `Annual_Income_k` vs. `Spending_Score` scatter plot (Step 2)
-  - `2_elbow_method_sse.png` — Elbow Method SSE (`km.inertia_`) across `k = 1..10` (Step 4)
+  - `2_elbow_method_sse.png` — ElbowMethod SSE (`km.inertia_`) across `k = 1..10` (Step 4)
   - `3_kmeans_clusters_k4.png` — Final `k = 4` clusters with centroids and legend (Step 7)
   - `4_silhouette_score_comparison.png` — Silhouette Score comparison across `k = 2..10` (Bonus)
 
